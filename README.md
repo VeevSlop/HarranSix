@@ -1,27 +1,47 @@
 # Harran Six
 
-An experimental six-survivor campaign launcher for **Dying Light 1.55 on Steam, Windows x64, build 24076292**. One host controls street crowd scaling. Up to five guests use a smaller launcher.
+**Everyone needs their own Steam copy of Dying Light and one launcher.** One person starts the game. Up to five friends can join. Only the host changes the settings.
 
-**Playtest 0.1** · Six simultaneous human players, online relay availability, quest progression and enemy sync across PCs still need testing. Back up your saves or use a test campaign. Use private LAN sessions only. Keep public matchmaking and invasions off.
+| Are you starting the game? | Did a friend invite you? |
+| --- | --- |
+| **[Download Host for Windows](https://github.com/VeevSlop/HarranSix/releases/download/v0.1.0/Harran-Six-Host.exe)** | **[Download Join for Windows](https://github.com/VeevSlop/HarranSix/releases/download/v0.1.0/Harran-Six-Join.exe)** |
+| Open `Harran-Six-Host.exe` | Open `Harran-Six-Join.exe` |
 
-## Downloads
+Open your file from **Downloads**. No ZIP to extract and no files to move. Keep the launcher for next time.
 
-| Who | File | Open after extracting |
-| --- | --- | --- |
-| Host | [Host and guest ZIP](https://github.com/VeevSlop/HarranSix/releases/download/v0.1.0/Harran-Six-0.1.zip) | `Harran Six - Host.exe` |
-| Guest | [Guest-only ZIP](https://github.com/VeevSlop/HarranSix/releases/download/v0.1.0/Harran-Six-Guest-0.1.zip) | `Harran Six - Join.exe` |
+**Before you play** — Start Steam and close Dying Light. You need internet the first time and a save with co-op unlocked. Back up your save or use a test campaign. The launchers are unsigned. If Windows blocks one, stop and leave your protection on.
 
-[Release notes](https://github.com/VeevSlop/HarranSix/releases/tag/v0.1.0) · [SHA-256 checksums](https://github.com/VeevSlop/HarranSix/releases/download/v0.1.0/Checksums.txt) · [Detailed instructions](play/Start%20here.txt) · [Test results](docs/TESTING.md)
+**Playtest 0.1** supports Dying Light 1.55 on Steam for Windows x64, build 24076292. Six people playing together, internet connections and shared quest progress still need testing.
 
-## Start a private session
+## Joining a friend
 
-1. **Everyone** needs a compatible Steam copy with campaign co-op unlocked. Start Steam, close the game and extract your ZIP to a separate folder. The launchers are unsigned. Keep your security protections enabled.
-2. **Host** — Choose **LAN / virtual LAN** for a trusted shared network, or **Internet relay** for a mixed group. Set the crowd target and use **Copy invite**. Send the invite privately. A relay operator can see session codes and game traffic. Only use a relay you trust.
-3. **Host** — Choose **Install and launch**. Load your campaign and check **Options → Online**. Select **LAN**, allow human co-op and turn off invasions. Wait until you are in the world before guests join.
-4. **Guests** — Paste the host’s invite, check the destination and choose **Install and launch**. Select **LAN** in the game, even over a relay. Use **Quick Match** or **Quick Join**. Everyone should keep their launcher open.
-5. **Finish** — Exit the game normally and wait for the launcher to finish cleanup. After a crash, reopen the same launcher with the game closed to recover before returning to normal Steam play.
+1. Wait for your friend to load their game. Copy the **whole invite** they sent you.
+2. Open **Harran-Six-Join.exe**. Click **Paste invite**. Check that the connection matches what your friend sent, then click **Install and launch**.
+3. Leave Join open. In Dying Light, load a co-op save and choose **Options → Online → LAN**, even if your friend lives far away.
+4. Choose **Quick Match** or **Quick Join**. Stay out of public matchmaking.
 
-If a session stays solo, check that everyone has reached the co-op unlock in First Assignment. Some missions force solo play. Relay connections can include players still in menus.
+## Hosting a game
+
+1. Open **Harran-Six-Host.exe**. If everyone is on the same home network, choose **LAN / virtual LAN**.
+2. If anyone is playing from another home, choose **Internet relay** for the whole group. **Use public relay** fills in the address for you. Only use a relay you trust. Its operator can see your invite code and game traffic.
+3. Leave the crowd setting at **20**. Click **Copy invite** and send it privately to your friends along with the [guest instructions](https://github.com/VeevSlop/HarranSix/blob/main/JOIN.md).
+4. Click **Install and launch**. Leave Host open. Load your campaign. Under **Options → Online**, choose **LAN**, allow human co-op and turn off invasions. Tell your friends when you’re in the game.
+
+## When you finish
+
+Exit the game first and let the launcher finish cleanup. If the game crashes, close it and reopen the same launcher before starting the game normally.
+
+## Need help?
+
+- **Can’t click Install and launch?** The host needs to pick a connection. Guests need to paste an invite. If the game file box is empty, click **Browse** and select `DyingLightGame.exe` in your Steam game folder.
+- **Still playing alone?** Everyone needs to finish the first night in **First Assignment** and reach the co-op prompt. Check that the host is in the game, everyone is using **LAN** and the invite is current. Some missions are solo only.
+- **Windows blocked the file?** Keep protection on. Stop and ask for help. Keep invites, network addresses, saves and logs private.
+
+## Downloads and checksums
+
+The individual launchers are identical to the ones in the ZIPs, with shorter file names. The ZIPs are still available for copying to a USB drive.
+
+[Launcher checksums](https://github.com/VeevSlop/HarranSix/releases/download/v0.1.0/Launcher-checksums.txt) · [Host and guest ZIP](https://github.com/VeevSlop/HarranSix/releases/download/v0.1.0/Harran-Six-0.1.zip) · [Guest ZIP](https://github.com/VeevSlop/HarranSix/releases/download/v0.1.0/Harran-Six-Guest-0.1.zip) · [ZIP checksums](https://github.com/VeevSlop/HarranSix/releases/download/v0.1.0/Checksums.txt) · [Release notes](https://github.com/VeevSlop/HarranSix/releases/tag/v0.1.0) · [Detailed ZIP instructions](play/Start%20here.txt) · [Test results](docs/TESTING.md)
 
 ## What changes
 
