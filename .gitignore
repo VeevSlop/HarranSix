@@ -1,0 +1,13 @@
+/dist/
+/work/
+/play/*
+!/play/Start here.txt
+*.dll
+*.exe
+*.pdb
+*.zip
+*.dmp
+*.log
+*.sav
+*.pak
+.vs/

@@ -1,0 +1,90 @@
+﻿HARRAN SIX    /    Dying Light 1.55    /    Private Windows playtest 0.1
+
+One host and five guests. Everyone needs their own compatible Steam PC copy,
+Steam running and campaign co-op unlocked. Use a backup or a test campaign.
+Keep the game in LAN mode, including when playing over a relay.
+Never enter public matchmaking with the mod loaded.
+
+Check co-op on each save before inviting anyone. In First Assignment,
+finish the first night and reach the co-op unlock prompt on the return
+to Spike. A campaign can load in solo mode even if the launcher reports
+the mod loaded. Some story sections, including the finale, also force solo.
+
+HOST
+
+1. Run Harran Six - Host.exe with Dying Light closed.
+2. For a group split across homes, choose Internet relay. Choose the author's
+   public relay if you trust it, or enter your own DLCoop relay address.
+   A relay carries everyone's game traffic. The operator can see it and the
+   session code. Never reuse a personal password. Availability can change.
+   For a trusted shared LAN or virtual LAN, choose LAN / virtual LAN instead.
+3. Choose a crowd target. Start at 20. Set it to 0 to isolate connection issues.
+   Copy invite and give that invite privately to your guests. Use the same
+   invite for local and remote players, including people in your house.
+4. Choose Install and launch. Leave the launcher open. In game, confirm LAN,
+   enable Allow human co-ops and keep invasions off. Check these in Options
+   > Online once the campaign loads.
+5. Tell your guests to join after the host is in the world. A new launch of
+   the host app creates a new relay invite. LAN uses the shared H6-LAN token.
+
+GUESTS
+
+1. Extract the guest ZIP. You only need Harran Six - Join.exe.
+2. Open Steam, close the game, run Join, paste the host's complete invite
+   and check the relay address. Choose Install and launch.
+3. Leave Join open. Load a campaign with co-op unlocked. Choose LAN in
+   Options > Online, then Quick Match or Quick Join from the game.
+   There are no guest difficulty or population settings.
+
+READING THE LAUNCHER
+
+Relay connections shows how many game instances share your relay invite.
+The survivor count comes from the host's crowd controller while
+scaling is on in a supported area. One can rise before the other.
+If the host sees Solo session, check the quest and Online options.
+If Relay connections stays at one, check that everyone pasted the latest
+invite and kept their launcher open. LAN-only sessions omit this count.
+When the host launcher says 6/6, check that all six can move and interact together.
+The player menu may omit players. Some AI routines consider five at a time.
+
+FIRST RUN AND CLEANUP
+
+The unsigned launchers fetch the original DLCoop 1.3.10 from its author's
+GitHub release. They check the ZIP, individual files and exact game build.
+A matching cache works offline. Existing mod files and unsupported builds
+are refused. Do not disable Windows security or game protections.
+Close Dying Light normally, then wait for the launcher to report session end.
+If the launcher or computer crashes, close the game and reopen the same
+launcher to recover before using the normal Steam shortcut.
+
+WHAT THE HOST CONTROLS
+
+Through four survivors you keep the existing crowd behavior. At 20, the
+target is about 20% more eligible crowd positions for five and 40% for six.
+The host tracks human survivors in the game. Joining players must stay for
+three seconds. Reductions take effect as the game next checks each zone.
+The setting applies only to selected ordinary street crowds in the Slums
+and Old Town. It does not multiply scripted waves, bosses or DLC populations.
+Actual counts depend on where you go and which slots the game can use.
+At zero, DLCoop's existing health and damage adjustments still apply.
+
+The host's change and restore counters track crowd zones.
+Actual zombie numbers can vary. The population controller and host-only
+synchronization are experimental. Six real players have not yet been tested.
+
+FIRST SIX-PLAYER RUN
+
+Use the same stretch of road and time of day with four, five and six players.
+Check that all six can see each other, hit the same enemies, revive the last
+two players, turn in a quest and travel together. Drop to four. Check the
+host's target returns to zero and rejoin, then save, reload and compare
+progress. Stop if enemies disagree between PCs or progression breaks.
+
+For troubleshooting, open %LOCALAPPDATA%\HarranSix\sessions on the affected
+PC. Start with status.txt in the latest folder. It records the launcher
+counters. The folder also contains the network log and, on a host
+with scaling enabled, population.log. Keep logs private. DLCoop also writes
+coop6_instance_0.log beside the game. No automatic log upload is included.
+
+Upstream project by Gyom03
+https://github.com/Gyom03/DLCoop/releases/tag/v1.3.10
