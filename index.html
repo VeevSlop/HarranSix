@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-GZJZiadHfeVgctoN13FPuqP/q0KZvCU6AojCva3kKGI='; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>Harran Six · Campaign invite</title>
+<style>
+  * { box-sizing:border-box }
+  [hidden] { display:none !important }
+  :root { color-scheme:dark; --ink:#faf8f3; --gold:#ffbc5a; --gray:#c0c5c7; --line:#3d4348 }
+  body {
+    margin:0; min-height:100vh; padding:clamp(14px,5vw,70px) 14px;
+    display:grid; place-items:center; color:var(--ink);
+    background:radial-gradient(ellipse at 63% 22%,#47302960,transparent 55%),#101418;
+    font:16px/1.5 "Segoe UI",system-ui,sans-serif
+  }
+  main {
+    width:min(100%,730px); min-width:0; overflow:hidden; background:#1b2025;
+    border:1px solid var(--line); border-radius:20px; box-shadow:0 25px 65px #0007
+  }
+  header { position:relative; isolation:isolate; background:#22242a; overflow:hidden }
+  header,.content { padding:clamp(20px,5.6vw,40px) }
+  header { padding-bottom:44px }
+  .sky { position:absolute; right:0; top:0; width:100%; height:100%; z-index:-2 }
+  header::after {
+    content:""; position:absolute; inset:0; z-index:-1;
+    background:linear-gradient(90deg,#191e23 0%,#191e23dc 30%,#191e2390 52%,transparent 75%),
+               linear-gradient(transparent 72%,#1b2025)
+  }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.16em; color:var(--gold); font-size:14px }
+  .brand small { font-size:11px; font-weight:600; letter-spacing:.08em; color:var(--gray); padding-left:10px; border-left:1px solid #ffffff50 }
+  h1 { font-size:clamp(28px,5vw,41px); line-height:1.12; letter-spacing:-.04em; margin:24px 0 8px }
+  p { margin:0; color:var(--gray) }
+  #route { font-weight:500; color:#f9ebd8; max-width:70%; text-wrap:balance }
+  .content { padding-top:0 }
+  .actions { display:flex; gap:12px }
+  a,button {
+    font:inherit; font-weight:650; cursor:pointer; display:flex; align-items:center; gap:10px;
+    justify-content:center; min-height:52px; text-decoration:none; border-radius:9px;
+    border:1px solid #62696f; background:#2a3036; color:var(--ink); padding:11px 17px
+  }
+  a { flex:1.6; background:var(--gold); color:#21180b; border-color:transparent }
+  button { flex:1 }
+  a:hover { background:#ffd08a }
+  button:hover { background:#383f46 }
+  :focus-visible { outline:3px solid white; outline-offset:3px }
+  #feedback:not(:empty), noscript { display:block; color:var(--gold); margin-top:12px }
+  details { margin:13px 0 0; color:var(--gray); font-size:14px }
+  summary { width:fit-content; cursor:pointer; text-decoration:underline; text-underline-offset:3px }
+  input {
+    width:100%; background:#12161b; color:var(--ink); font:15px/1.5 Consolas,monospace;
+    border:1px solid #656d75; padding:9px; border-radius:6px; margin:13px 0 6px
+  }
+  ol { margin:22px 0; padding:20px 0 0; border-top:1px solid var(--line); list-style:none; counter-reset:steps }
+  li { counter-increment:steps; display:flex; align-items:flex-start; gap:14px }
+  li+li { margin-top:16px }
+  li::before {
+    content:counter(steps); width:26px; height:26px; flex:none; color:var(--gold); background:#342e25;
+    text-align:center; font-weight:700; font-size:14px; line-height:24px; border:1px solid #755a34; border-radius:50%
+  }
+  strong { color:var(--ink); font-weight:650 }
+  footer { font-size:14px; color:var(--gray); padding-top:17px; border-top:1px solid var(--line) }
+  @media(max-width:580px) {
+    .actions { flex-direction:column }
+    header { padding-top:90px; padding-bottom:25px }
+    header::after { background:linear-gradient(transparent 8%,#1b2025dd 49%,#1b2025) }
+    .sky { height:164px }
+    #route { max-width:none }
+    h1 { margin:12px 0 6px }
+    .brand { font-size:13px }
+    .brand small { font-size:10px }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg class="sky" aria-hidden="true" viewBox="0 0 730 196" preserveAspectRatio="xMaxYMin slice">
+      <defs>
+        <linearGradient id="dusk" x2="0" y2="1">
+          <stop stop-color="#504357"/><stop offset=".5" stop-color="#ed9058"/><stop offset="1" stop-color="#ffce76"/>
+        </linearGradient>
+        <radialGradient id="glow">
+          <stop stop-color="#fff1ab" stop-opacity=".75"/><stop offset="1" stop-color="#ffbe62" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <path fill="url(#dusk)" d="M0 0H730V196H0Z"/>
+      <circle cx="604" cy="78" r="148" fill="url(#glow)"/>
+      <circle cx="604" cy="78" r="47" fill="#ffdf89"/>
+      <path fill="#bc7059" opacity=".38" d="M410 64l65-6 48 3 51 3zM560 94l83-8 44 4 43-6v10zM634 43l74-7 22 3v4z"/>
+      <path fill="#a45f50" d="M370 142l77-41 21 9 55-30 26 18 19-4 49 23 20-12 22 8 71-34v117H370Z"/>
+      <path fill="#673e40" d="M320 196v-64h134v-22h18v10h22v-12h17v16h10V99h23v35h24v-17h5v-10h6v10h4v12h19v-19h10v7h12V91h29v29h30v-19h23v17h24v78Z"/>
+      <g stroke="#332f38" fill="none" stroke-width="2">
+        <path d="M531 155l12-116 11 116m-20-28 16-20-12-15 9-12-6-11m11 59-16-20 12-16-10-12 7-11m-10-12h17m-17 4h17m-9-4V18"/>
+        <path d="M461 121V55h6v66m-42-56h118l-76-17-26 17m41 0v26m-55-26v9h14v-9"/>
+        <path d="M659 51q8 0 10 5 3-7 9-9m-26 18q4 0 6 3 1-5 5-6m26-30q4 0 6 3 1-5 5-6"/>
+      </g>
+      <circle cx="543" cy="18" r="2.6" fill="#ffcb73"/>
+      <path fill="#2e2931" d="M356 196v-60h32v-17h37v15h17v-21h29v24h24v-11h9v-4h12v20h9v-15h31v20h35v-12h6v-6h13v6h8v15h22v-30a20 20 0 0 1 40 0v20h18v-13h32v69Z"/>
+      <path stroke="#221e26" stroke-width="3" d="M660 110V88m48 45V69m-8 12h18m-14-7h17"/>
+      <path stroke="#221e26" fill="none" d="M543 63q75 125 165 25l22 14M543 63q71 97 165 25"/>
+      <path fill="#1b2025" d="M0 0h342v114h46v34h65v-13h16v19h20v-7h37v16h42v-9h16v10h25v-7h20v-12h44v14h18V96h39v100H0Z"/>
+      <path stroke="#ffc66d" stroke-width="3" opacity=".85" d="M535 135h3m6 0h3m106-10h4m7 0h4m-9 8h4m37-24h6m5 0h5m-16 15h6m5 18h5"/>
+    </svg>
+    <div class="brand">
+      <svg width="28" height="19" aria-hidden="true" viewBox="0 0 28 19">
+        <path fill="currentColor" d="M7 0h5L5 19H0zm8 0h5l-7 19H8zm8 0h5l-7 19h-5z"/>
+      </svg>
+      HARRAN SIX <small>PLAYTEST 0.2</small>
+    </div>
+    <h1 id="heading">Got an invite?</h1>
+    <p id="route">Open the full link your host sent you in private chat.</p>
+  </header>
+  <div class="content">
+    <noscript>Open Harran Six – Join and paste the invite from your host.</noscript>
+    <section id="invite" hidden aria-label="Join this session">
+      <div class="actions">
+        <a id="launch" rel="noreferrer">
+          Open Harran Six
+          <svg width="20" height="20" aria-hidden="true" viewBox="0 0 20 20">
+            <path d="M4 16 16 4M5 4h11v11" stroke="currentColor" stroke-width="2" fill="none"/>
+          </svg>
+        </a>
+        <button id="copy" type="button">
+          <svg width="19" height="19" aria-hidden="true" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.6">
+            <rect x="7" y="7" width="11" height="11" rx="2"/><path d="M4 13H2V2h11v2"/>
+          </svg>
+          Copy invite
+        </button>
+      </div>
+      <p id="feedback" role="status"></p>
+      <details id="manual">
+        <summary>Show private invite for manual copying</summary>
+        <input id="code" type="text" readonly aria-label="Private invite" autocomplete="off" spellcheck="false">
+        <p>Copy this code. In Harran Six – Join, choose <strong>Paste invite</strong>.</p>
+      </details>
+    </section>
+    <ol>
+      <li><p><strong>First time?</strong> Open Harran Six – Join 0.2 and select <strong>Install Join</strong> once. Start Steam and close Dying Light.</p></li>
+      <li><p><strong>Open your invite.</strong> Check the connection in the app and choose <strong>Join game</strong>. Leave Join open while you play.</p></li>
+      <li><p><strong>Load a co-op save.</strong> Choose <strong>Options → Online → LAN</strong>, then <strong>Quick Match</strong>, even when playing over the internet.</p></li>
+    </ol>
+    <footer>Only join people you trust. Keep the link private and stay out of public matchmaking.</footer>
+  </div>
+</main>
+<script>
+(() => {
+  'use strict';
+  // Match Session.Address. Encoded or wrapped links are never decoded into commands.
+  function validInvite(value) {
+    if (value === 'H6-LAN') return true;
+    if (value.length > 280 || /[^A-Za-z0-9.:\-]/.test(value)) return false;
+    const match = /^H6-([A-Za-z0-9.\-]{1,253})(?::([0-9]{1,5}))?-[0-9A-F]{16}$/.exec(value);
+    if (!match || (match[2] && (+match[2] < 1 || +match[2] > 65535))) return false;
+    const labels = match[1].split('.');
+    if (/^[0-9.]+$/.test(match[1])) {
+      return labels.length === 4 && +labels[0] > 0 && +labels[0] < 224 &&
+        labels.every(n => /^(0|[1-9][0-9]{0,2})$/.test(n) && +n <= 255);
+    }
+    return labels.every(label => /^[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?$/.test(label));
+  }
+
+  const get = id => document.getElementById(id);
+  const invite = get('invite'), manual = get('manual'), code = get('code');
+  const launch = get('launch'), feedback = get('feedback');
+  let token = '';
+  function loadInvite() {
+    token = '';
+    invite.hidden = true;
+    launch.removeAttribute('href');
+    manual.open = false;
+    code.value = feedback.textContent = '';
+    const fragment = location.hash.slice(1);
+    if (window.self !== window.top || location.search || !validInvite(fragment)) {
+      get('heading').textContent = fragment || location.search ? 'Check your invite' : 'Got an invite?';
+      get('route').textContent = 'Open the full link your host sent you in private chat.';
+      return;
+    }
+    token = fragment;
+    get('heading').textContent = 'Join the campaign';
+    get('route').textContent = token === 'H6-LAN' ? 'Dying Light  ·  Home network' : 'Dying Light  ·  Internet relay';
+    launch.href = 'harransix://join/' + token;
+    invite.hidden = false;
+  }
+  manual.addEventListener('toggle', () => { code.value = manual.open ? token : ''; });
+  code.addEventListener('click', () => code.select());
+  launch.addEventListener('click', () => {
+    feedback.textContent = 'If the app stays closed, copy the invite and use Paste invite in Join.';
+  });
+  get('copy').addEventListener('click', async () => {
+    const current = token;
+    if (!current) return;
+    try {
+      await navigator.clipboard.writeText(current);
+      if (token === current) feedback.textContent = 'Copied. Open Harran Six – Join and choose Paste invite.';
+    } catch {
+      if (token !== current) return;
+      manual.open = true;
+      code.value = current;
+      code.focus();
+      code.select();
+      feedback.textContent = 'Press Ctrl+C to copy the selected invite.';
+    }
+  });
+  window.addEventListener('hashchange', loadInvite);
+  loadInvite();
+})();
+</script>
+</body>
+</html>
